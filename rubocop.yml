@@ -1,0 +1,67 @@
+plugins:
+  - rubocop-capybara
+  - rubocop-minitest
+  - rubocop-performance
+  - rubocop-rails
+
+inherit_mode:
+  merge:
+    - Exclude
+
+AllCops:
+  Exclude:
+    - "**/bin/**/*"
+  DisplayCopNames: true
+  DisplayStyleGuide: true
+  NewCops: enable
+  SuggestExtensions: true
+
+Layout/ArgumentAlignment:
+  EnforcedStyle: with_fixed_indentation
+Layout/EndAlignment:
+  EnforcedStyleAlignWith: variable
+Layout/MultilineMethodCallIndentation:
+  EnforcedStyle: indented
+
+Metrics/AbcSize:
+  Enabled: false
+Metrics/BlockLength:
+  Enabled: false
+Metrics/ClassLength:
+  Enabled: false
+Metrics/CyclomaticComplexity:
+  Enabled: false
+Metrics/MethodLength:
+  Enabled: false
+Metrics/ModuleLength:
+  Enabled: false
+Metrics/PerceivedComplexity:
+  Enabled: false
+
+Minitest/MultipleAssertions:
+  Enabled: false
+
+Performance/CollectionLiteralInLoop:
+  Exclude:
+    - "**/test/**/*"
+Performance/StringIdentifierArgument:
+  Enabled: false
+Performance/UnfreezeString:
+  Enabled: false
+
+Rails/LexicallyScopedActionFilter:
+  Enabled: false
+Rails/HttpStatus:
+  EnforcedStyle: numeric
+Rails/SkipsModelValidations:
+  AllowedMethods:
+    - touch
+
+Style/ClassAndModuleChildren:
+  EnforcedStyle: compact
+Style/Documentation:
+  Enabled: false
+Style/FrozenStringLiteralComment:
+  EnforcedStyle: never
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
